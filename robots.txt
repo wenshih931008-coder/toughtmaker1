@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wenshih931008-coder.github.io/toughtmaker1/sitemap.xml
